@@ -18,7 +18,7 @@ export default defineConfig(({ mode }) => {
     plugins.push(vueDevTools());
   }
 
-  if (mode !== 'unit-test') {
+  if (mode !== 'unit-test' && mode !== 'e2e-test') {
     plugins.push(
       VitePWA({
         registerType: 'autoUpdate',
