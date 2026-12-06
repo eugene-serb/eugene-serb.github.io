@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { ROUTES } from '@/pages';
+import { ROUTES } from '@/shared/configs';
 import { RouterLink } from 'vue-router';
 import { computed } from 'vue';
 

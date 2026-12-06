@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { RouterLink } from 'vue-router';
-import { ROUTES } from '../routes';
+import { ROUTES } from '@/shared/configs';
 </script>
 
 <template>
