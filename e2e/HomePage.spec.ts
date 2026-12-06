@@ -2,6 +2,7 @@ import { test, expect } from '@playwright/test';
 
 test.describe('HomePage', () => {
   test('all widgets are visible', async ({ page }) => {
+    await page.clock.setFixedTime('2026-06-01T12:00:00.000Z');
     await page.goto('/');
 
     await expect(page.locator('[data-id="header-block"]')).toBeVisible();

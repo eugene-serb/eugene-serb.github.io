@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { RouterLink } from 'vue-router';
-import { ROUTES } from '../routes';
+import { ROUTES } from '@/shared/configs';
 </script>
 
 <template>
@@ -8,7 +8,7 @@ import { ROUTES } from '../routes';
     <h1 class="visually-hidden">Eugene Serb — 404</h1>
 
     <div :class="$style.banner">
-      <h1>404</h1>
+      <h2 :class="$style.banner__title">404</h2>
       <p>
         <span>File not found. Please, go to the </span>
         <RouterLink :to="ROUTES.homepage.path" target="_self">homepage</RouterLink>
@@ -36,5 +36,9 @@ import { ROUTES } from '../routes';
   justify-content: flex-start;
   align-items: flex-start;
   gap: 8px;
+
+  &__title {
+    font-size: var(--h1-size);
+  }
 }
 </style>

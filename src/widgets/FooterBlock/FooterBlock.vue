@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { ROUTES } from '@/pages';
+import { ROUTES } from '@/shared/configs';
 import { RouterLink } from 'vue-router';
 import { computed } from 'vue';
 
@@ -15,7 +15,10 @@ const currentYear = computed<number>(() => new Date().getFullYear());
       }}</RouterLink>.
       {{ $t('widgets.Footer.license') }}
     </span>
-    <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank" rel="noopener"
+    <a
+      href="https://creativecommons.org/licenses/by-nc-nd/4.0/"
+      target="_blank"
+      rel="noopener noreferrer"
       >CC&nbsp;BY&#8209;NC&#8209;ND&nbsp;4.0</a
     >
     <br />

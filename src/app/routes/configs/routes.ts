@@ -1,4 +1,4 @@
-import { ROUTES } from '@/pages';
+import { ROUTES } from '@/shared/configs';
 
 export const routes = [
   {
