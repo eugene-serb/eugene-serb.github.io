@@ -1,6 +1,6 @@
-import type { MergeHead, UseHeadInput } from '@vueuse/head';
+import type { UseHeadInput } from '@unhead/vue';
 
-export const metaHomePage: UseHeadInput<MergeHead> = {
+export const metaHomePage: UseHeadInput = {
   title: 'Eugene Serb — Homepage',
   meta: [
     {

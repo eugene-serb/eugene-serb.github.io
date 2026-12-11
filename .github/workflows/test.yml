@@ -17,8 +17,8 @@ jobs:
   test:
     strategy:
       matrix:
-        node-version: [24]
-        os: [ubuntu-24.04]
+        node-version: [26]
+        os: [ubuntu-26.04]
 
     runs-on: ${{ matrix.os }}
 

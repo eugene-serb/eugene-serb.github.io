@@ -13,8 +13,8 @@ jobs:
   build-and-deploy:
     strategy:
       matrix:
-        node-version: [24]
-        os: [ubuntu-24.04]
+        node-version: [26]
+        os: [ubuntu-26.04]
 
     concurrency: ci-${{ github.ref }}
 

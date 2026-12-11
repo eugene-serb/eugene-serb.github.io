@@ -1,6 +1,6 @@
 {
   "name": "eugene-serb.github.io",
-  "version": "2.3.2",
+  "version": "2.4.0",
   "private": true,
   "type": "module",
   "description": "Eugene Serb — Homepage",
@@ -25,7 +25,7 @@
     "url": "https://github.com/eugene-serb/eugene-serb.github.io/issues"
   },
   "engines": {
-    "node": ">=24.23.0",
+    "node": ">=26.15.0",
     "npm": ">=11.21.3"
   },
   "scripts": {
@@ -45,7 +45,7 @@
     "prepare": "husky"
   },
   "dependencies": {
-    "@vueuse/head": "^2.0.0",
+    "@unhead/vue": "^3.5.5",
     "pinia": "^4.1.0",
     "vue": "^3.5.47",
     "vue-i18n": "^11.4.29",
@@ -57,14 +57,14 @@
     "@playwright/test": "^1.66.0",
     "@tsconfig/node24": "^24.0.6",
     "@types/jsdom": "^30.0.0",
-    "@types/node": "^24.19.5",
+    "@types/node": "^26.6.12",
     "@vitejs/plugin-vue": "^6.1.1",
     "@vitest/coverage-v8": "^5.0.5",
     "@vitest/eslint-plugin": "^1.6.28",
     "@vue/eslint-config-typescript": "^14.9.0",
     "@vue/test-utils": "^2.6.0",
     "@vue/tsconfig": "^0.9.1",
-    "eslint": "^10.16.0",
+    "eslint": "^10.17.0",
     "eslint-config-prettier": "^10.2.0",
     "eslint-plugin-playwright": "^2.12.2",
     "eslint-plugin-vue": "^10.13.0",
