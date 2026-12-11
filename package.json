@@ -45,7 +45,7 @@
     "prepare": "husky"
   },
   "dependencies": {
-    "@vueuse/head": "^2.0.0",
+    "@unhead/vue": "^3.5.5",
     "pinia": "^4.1.0",
     "vue": "^3.5.47",
     "vue-i18n": "^11.4.29",

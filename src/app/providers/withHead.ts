@@ -1,3 +1,3 @@
-import { createHead } from '@vueuse/head';
+import { createHead } from '@unhead/vue/client';
 
 export const head = createHead();

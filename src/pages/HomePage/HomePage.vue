@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { useHead, useHeadSafe } from '@vueuse/head';
+import { useHead, useHeadSafe } from '@unhead/vue';
 import { HeroBlock, LinkButtons } from '@/widgets';
 import { metaHomePage, personSchema } from './const';
 
@@ -8,7 +8,7 @@ useHeadSafe({
   script: [
     {
       type: 'application/ld+json',
-      textContent: personSchema,
+      textContent: JSON.stringify(personSchema),
     },
   ],
 });
