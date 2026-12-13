@@ -1,1 +1,1 @@
-export { default as LinkButton } from './LinkButton.vue';
+export * from './LinkButton';

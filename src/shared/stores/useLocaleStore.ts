@@ -1,5 +1,5 @@
-import type { Ref } from 'vue';
 import { onMounted, ref, watch } from 'vue';
+import { defineStore } from 'pinia';
 
 export const enum Locale {
   EN = 'en',
@@ -10,10 +10,14 @@ const ALLOWED_LOCALES: string[] = [Locale.EN, Locale.RU];
 
 const LOCAL_STORAGE_KEY = 'es-locale';
 
-export function useLocale(locale: Ref<string>) {
+export const useLocaleStore = defineStore('useLocale', () => {
   const preferredLocale = ref(Locale.EN);
 
-  function setLocaleToLocalStorage(locale: string) {
+  function setLocale(value: Locale) {
+    preferredLocale.value = value;
+  }
+
+  function setLocaleToLocalStorage(locale: Locale) {
     try {
       localStorage.setItem(LOCAL_STORAGE_KEY, JSON.stringify(locale));
     } catch (e) {
@@ -21,7 +25,7 @@ export function useLocale(locale: Ref<string>) {
     }
   }
 
-  watch(locale, setLocaleToLocalStorage);
+  watch(preferredLocale, setLocaleToLocalStorage);
 
   function getLocaleFromLocaleStorage() {
     try {
@@ -49,6 +53,7 @@ export function useLocale(locale: Ref<string>) {
   });
 
   return {
+    setLocale,
     preferredLocale,
   };
-}
+});
