@@ -4,9 +4,12 @@ import LightModeIcon from '@/shared/assets/icons/light-mode.svg';
 import DarkModeAutoIcon from '@/shared/assets/icons/dark-mode-auto.svg';
 import DarkModeIcon from '@/shared/assets/icons/dark-mode.svg';
 import { computed, onMounted } from 'vue';
-import { Theme, useTheme } from '@/shared/use';
+import { Theme, useThemeStore } from '@/shared/stores';
+import { storeToRefs } from 'pinia';
+import { IconButton } from '@/shared/ui';
 
-const { preferredTheme, currentTheme, setTheme, changeTheme } = useTheme();
+const themeStore = useThemeStore();
+const { preferredTheme, currentTheme } = storeToRefs(themeStore);
 
 const themeIcon = computed(() => {
   if (currentTheme.value === Theme.SYSTEM) {
@@ -25,10 +28,25 @@ const themeIcon = computed(() => {
 });
 
 onMounted(() => {
-  setTheme();
+  themeStore.setTheme();
 });
 </script>
 
 <template>
-  <component :is="themeIcon" @click="changeTheme" />
+  <IconButton @click="themeStore.changeTheme">
+    <component :is="themeIcon" :class="$style.icon" />
+  </IconButton>
 </template>
+
+<style module lang="scss">
+.icon {
+  cursor: pointer;
+  color: var(--color-text-tertiary);
+  transition: all 0.4s ease;
+
+  &:hover {
+    color: var(--color-primary);
+    transition: all 0.2s ease;
+  }
+}
+</style>

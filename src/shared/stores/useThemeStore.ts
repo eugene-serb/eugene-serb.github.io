@@ -1,4 +1,5 @@
 import { onMounted, onUnmounted, ref, watch } from 'vue';
+import { defineStore } from 'pinia';
 
 export const enum Theme {
   SYSTEM = 'system',
@@ -18,7 +19,7 @@ const NEXT_THEME_BY_PREVIOUS: Record<Theme, Theme> = {
 
 const LOCAL_STORAGE_KEY = 'es-theme';
 
-export function useTheme() {
+export const useThemeStore = defineStore('useThemeStore', () => {
   const preferredTheme = ref<PreferredTheme>(Theme.LIGHT);
 
   function getThemeFromLocalStorage() {
@@ -105,4 +106,4 @@ export function useTheme() {
     setTheme,
     changeTheme,
   };
-}
+});
