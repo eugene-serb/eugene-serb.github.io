@@ -24,38 +24,35 @@ defineProps<{
   border: var(--number-border-size) solid var(--color-border);
   border-radius: 8px;
   padding: 8px;
-
   display: flex;
   flex-direction: row;
   justify-content: flex-start;
   align-items: center;
   gap: 0;
 
-  @media only screen and (min-width: 320px) {
+  @media only screen and (width >= 320px) {
     justify-content: center;
   }
 
   background-color: var(--color-surface);
   overflow: hidden;
-
   text-decoration: none;
   transition: all 0.4s ease;
 
   &__wrapper {
     width: 100%;
     overflow: visible;
-
     display: flex;
     flex-direction: row;
     justify-content: flex-start;
     align-items: center;
     gap: 8px;
 
-    @media only screen and (min-width: 320px) {
+    @media only screen and (width >= 320px) {
       width: 30%;
     }
 
-    @media only screen and (min-width: 440px) {
+    @media only screen and (width >= 440px) {
       width: 20%;
     }
   }
@@ -66,10 +63,8 @@ defineProps<{
     height: 32px;
     min-height: 32px;
     overflow: visible;
-
     font-size: 24px;
     line-height: 24px;
-
     display: flex;
     flex-direction: row;
     justify-content: center;
@@ -85,7 +80,6 @@ defineProps<{
   &:hover {
     border: var(--number-border-size) solid var(--color-primary-hover);
     background-color: var(--color-primary-light);
-
     transition: all 0.2s ease;
     transform: translateX(4px);
     text-decoration: none;

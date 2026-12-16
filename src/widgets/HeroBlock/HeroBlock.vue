@@ -16,7 +16,6 @@ import AvatarImgSrc from '@/shared/assets/images/avatar.jpg';
 <style module lang="scss">
 .hero {
   width: 100%;
-
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -30,7 +29,6 @@ import AvatarImgSrc from '@/shared/assets/images/avatar.jpg';
   height: 100%;
   max-height: 200px;
   aspect-ratio: 1 / 1;
-
   border: 4px solid var(--color-border);
   border-radius: 50%;
 }

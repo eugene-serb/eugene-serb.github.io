@@ -15,7 +15,6 @@ import { RouterView } from 'vue-router';
 <style module lang="scss">
 .root {
   min-height: 100vh;
-
   display: flex;
   flex-direction: column;
   justify-content: flex-start;

@@ -46,7 +46,6 @@ import { LinkButton } from './ui';
 <style module lang="scss">
 .buttons {
   width: 100%;
-
   display: flex;
   flex-direction: column;
   justify-content: flex-start;

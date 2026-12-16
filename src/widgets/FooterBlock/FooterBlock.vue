@@ -30,6 +30,6 @@ const currentYear = computed<number>(() => new Date().getFullYear());
 <style module lang="scss">
 .footer {
   width: 100%;
-  padding: 0 0 8px 0;
+  padding: 0 0 8px;
 }
 </style>

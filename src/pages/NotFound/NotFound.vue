@@ -21,13 +21,11 @@ import { ROUTES } from '@/shared/configs';
 <style module lang="scss">
 .page {
   width: 100%;
-
   display: flex;
   flex-direction: column;
   justify-content: flex-start;
   align-items: flex-start;
   gap: 32px;
-
   margin-top: 32px;
 }
 

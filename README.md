@@ -2,7 +2,7 @@
 
 Personal website. **[[rep](https://github.com/eugene-serb/eugene-serb.github.io/)] [[site](https://eugene-serb.github.io/)]**
 
-This is a repository of my personal website that contains links and description of my projects, as well as information about my contacts, biography, skills and services.
+This is a repository of my personal website that contains links of my projects and my contacts.
 
 ## Stack:
 
@@ -17,12 +17,12 @@ This is a repository of my personal website that contains links and description 
 ![](https://img.shields.io/badge/Vue%20Router-informational?style=flat-square&logo=vue.js&logoColor=FFFFFF&color=42B983)
 ![](https://img.shields.io/badge/Pinia-informational?style=flat-square&logo=pinia&logoColor=FFFFFF&color=42B983&labelColor=42B983)
 ![](https://img.shields.io/badge/Vite-informational?style=flat-square&logo=vite&logoColor=FFFFFF&color=42B983)
-![](https://img.shields.io/badge/VueUse-informational?style=flat-square&logo=vueuse&logoColor=FFFFFF&color=42B983)
 ![](https://img.shields.io/badge/Vitest-informational?style=flat-square&logo=vitest&logoColor=FFFFFF&color=42B983)
 ![](https://img.shields.io/badge/🎭-Playwright-informational?style=flat-square&logo=playwright&logoColor=FFFFFF&color=45BA4B&labelColor=45BA4B)
 ![](https://img.shields.io/badge/Node.JS-informational?style=flat-square&logo=node.js&logoColor=FFFFFF&color=3C873A)
 ![](https://img.shields.io/badge/ESLint-informational?style=flat-square&logo=eslint&logoColor=FFFFFF&color=8181F2)
 ![](https://img.shields.io/badge/Prettier-informational?style=flat-square&logo=prettier&logoColor=FFFFFF&color=1A2B34)
+![](https://img.shields.io/badge/Stylelint-informational?style=flat-square&logo=stylelint&logoColor=FFFFFF&color=1C1E21)
 ![](https://img.shields.io/badge/📝-JSDoc-informational?style=flat-square&logo=jsdoc&logoColor=FFFFFF&color=006FBB&labelColor=006FBB)
 ![](https://img.shields.io/badge/npm-informational?style=flat-square&logo=npm&logoColor=FFFFFF&color=CB0000)
 ![](https://img.shields.io/badge/Git-informational?style=flat-square&logo=git&logoColor=FFFFFF&color=BC4420)
@@ -37,6 +37,8 @@ This is a repository of my personal website that contains links and description 
 - `npm run type-check` — run type check
 - `npm run lint` — run lint check
 - `npm run lint:fix` — run lint fix
+- `npm run lint:styles` — run style lint check
+- `npm run lint:styles:fix` — run style lint fix
 - `npm run format` — run prettier check
 - `npm run format:fix` — run prettier fix all
 - `npm run test` — run all tests

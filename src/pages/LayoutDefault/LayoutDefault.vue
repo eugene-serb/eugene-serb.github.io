@@ -22,7 +22,6 @@ import { FooterBlock, HeaderBlock } from '@/widgets';
   margin: 0 auto;
   padding-left: 16px;
   padding-right: 16px;
-
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -32,7 +31,6 @@ import { FooterBlock, HeaderBlock } from '@/widgets';
 
 .top {
   width: 100%;
-
   display: flex;
   flex-direction: column;
   justify-content: space-between;
