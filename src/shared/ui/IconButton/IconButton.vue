@@ -17,7 +17,6 @@
   min-width: 24px;
   height: 24px;
   min-height: 24px;
-
   display: flex;
   flex-direction: row;
   justify-content: center;
