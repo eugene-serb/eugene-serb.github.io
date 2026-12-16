@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { ThemeButton, LanguageButton } from './ui';
+import { LanguageButton,ThemeButton } from './ui';
 </script>
 
 <template>

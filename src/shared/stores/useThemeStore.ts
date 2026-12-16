@@ -1,5 +1,5 @@
-import { onMounted, onUnmounted, ref, watch } from 'vue';
 import { defineStore } from 'pinia';
+import { onMounted, onUnmounted, ref, watch } from 'vue';
 
 export const enum Theme {
   SYSTEM = 'system',

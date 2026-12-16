@@ -1,7 +1,8 @@
 <script setup lang="ts">
+import { storeToRefs } from 'pinia';
 import { watch } from 'vue';
 import { useI18n } from 'vue-i18n';
-import { storeToRefs } from 'pinia';
+
 import LanguageIcon from '@/shared/assets/icons/language.svg';
 import { Locale, useLocaleStore } from '@/shared/stores';
 import { IconButton } from '@/shared/ui';

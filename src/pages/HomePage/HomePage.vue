@@ -1,6 +1,8 @@
 <script setup lang="ts">
 import { useHead, useHeadSafe } from '@unhead/vue';
+
 import { HeroBlock, LinkButtons } from '@/widgets';
+
 import { metaHomePage, personSchema } from './const';
 
 useHead(metaHomePage);

@@ -1,5 +1,5 @@
-import { onMounted, ref, watch } from 'vue';
 import { defineStore } from 'pinia';
+import { onMounted, ref, watch } from 'vue';
 
 export const enum Locale {
   EN = 'en',
