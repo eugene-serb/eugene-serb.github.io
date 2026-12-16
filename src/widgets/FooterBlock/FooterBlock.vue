@@ -1,7 +1,8 @@
 <script setup lang="ts">
-import { ROUTES } from '@/shared/configs';
-import { RouterLink } from 'vue-router';
 import { computed } from 'vue';
+import { RouterLink } from 'vue-router';
+
+import { ROUTES } from '@/shared/configs';
 
 const currentYear = computed<number>(() => new Date().getFullYear());
 </script>

@@ -1,11 +1,11 @@
-import { fileURLToPath, URL } from 'node:url';
 import { resolve } from 'node:path';
+import { fileURLToPath, URL } from 'node:url';
 
-import { defineConfig, PluginOption } from 'vite';
 import vue from '@vitejs/plugin-vue';
+import { defineConfig, PluginOption } from 'vite';
+import { VitePWA } from 'vite-plugin-pwa';
 import vueDevTools from 'vite-plugin-vue-devtools';
 import svgLoader from 'vite-svg-loader';
-import { VitePWA } from 'vite-plugin-pwa';
 
 const ROOT = resolve(import.meta.dirname, 'src/entries');
 const PUBLIC_DIR = resolve(import.meta.dirname, 'public');

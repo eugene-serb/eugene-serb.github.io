@@ -1,11 +1,12 @@
 <script setup lang="ts">
-import LightModeAutoIcon from '@/shared/assets/icons/light-mode-auto.svg';
-import LightModeIcon from '@/shared/assets/icons/light-mode.svg';
-import DarkModeAutoIcon from '@/shared/assets/icons/dark-mode-auto.svg';
-import DarkModeIcon from '@/shared/assets/icons/dark-mode.svg';
-import { computed, onMounted } from 'vue';
-import { Theme, useThemeStore } from '@/shared/stores';
 import { storeToRefs } from 'pinia';
+import { computed, onMounted } from 'vue';
+
+import DarkModeIcon from '@/shared/assets/icons/dark-mode.svg';
+import DarkModeAutoIcon from '@/shared/assets/icons/dark-mode-auto.svg';
+import LightModeIcon from '@/shared/assets/icons/light-mode.svg';
+import LightModeAutoIcon from '@/shared/assets/icons/light-mode-auto.svg';
+import { Theme, useThemeStore } from '@/shared/stores';
 import { IconButton } from '@/shared/ui';
 
 const themeStore = useThemeStore();

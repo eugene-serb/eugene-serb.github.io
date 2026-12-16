@@ -1,9 +1,10 @@
 <script setup lang="ts">
-import TelegramIcon from '@/shared/assets/icons/telegram.svg';
 import GithubIcon from '@/shared/assets/icons/github.svg';
-import NpmIcon from '@/shared/assets/icons/npm.svg';
 import LinkedInIcon from '@/shared/assets/icons/linkedin.svg';
+import NpmIcon from '@/shared/assets/icons/npm.svg';
+import TelegramIcon from '@/shared/assets/icons/telegram.svg';
 import WaveloversIcon from '@/shared/assets/icons/wavelovers.svg';
+
 import { LinkButton } from './ui';
 </script>
 

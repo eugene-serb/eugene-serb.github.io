@@ -1,6 +1,6 @@
 {
   "name": "eugene-serb.github.io",
-  "version": "2.5.1",
+  "version": "2.5.2",
   "private": true,
   "type": "module",
   "description": "Eugene Serb — Homepage",
@@ -46,10 +46,10 @@
   },
   "dependencies": {
     "@unhead/vue": "^3.5.5",
-    "pinia": "^4.1.0",
+    "pinia": "^4.1.1",
     "vue": "^3.5.47",
     "vue-i18n": "^11.5.2",
-    "vue-router": "^5.7.1"
+    "vue-router": "^5.7.2"
   },
   "devDependencies": {
     "@commitlint/cli": "^21.3.0",
@@ -67,11 +67,11 @@
     "eslint": "^10.17.0",
     "eslint-config-prettier": "^10.2.0",
     "eslint-plugin-playwright": "^2.12.3",
+    "eslint-plugin-simple-import-sort": "^14.0.0",
     "eslint-plugin-vue": "^10.13.0",
     "husky": "^9.1.7",
     "jiti": "^2.7.0",
     "jsdom": "^31.3.0",
-    "npm-run-all2": "^9.1.0",
     "prettier": "^3.10.3",
     "sass": "^1.109.0",
     "typescript": "^6.0.3",
