@@ -1,4 +1,4 @@
-import { expect,test } from '@playwright/test';
+import { expect, test } from '@playwright/test';
 
 test.describe('HomePage', () => {
   test('all widgets are visible', async ({ page }) => {
