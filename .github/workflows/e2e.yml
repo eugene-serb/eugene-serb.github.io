@@ -25,7 +25,7 @@ jobs:
     timeout-minutes: 30
 
     container:
-      image: mcr.microsoft.com/playwright:v1.66.0-resolute
+      image: mcr.microsoft.com/playwright:v1.66.1-resolute
       options: --user 1001
 
     steps:
