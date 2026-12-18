@@ -21,8 +21,9 @@ This is a repository of my personal website that contains links of my projects a
 ![](https://img.shields.io/badge/🎭-Playwright-informational?style=flat-square&logo=playwright&logoColor=FFFFFF&color=45BA4B&labelColor=45BA4B)
 ![](https://img.shields.io/badge/Node.JS-informational?style=flat-square&logo=node.js&logoColor=FFFFFF&color=3C873A)
 ![](https://img.shields.io/badge/ESLint-informational?style=flat-square&logo=eslint&logoColor=FFFFFF&color=8181F2)
-![](https://img.shields.io/badge/Prettier-informational?style=flat-square&logo=prettier&logoColor=FFFFFF&color=1A2B34)
 ![](https://img.shields.io/badge/Stylelint-informational?style=flat-square&logo=stylelint&logoColor=FFFFFF&color=1C1E21)
+![](https://img.shields.io/badge/Prettier-informational?style=flat-square&logo=prettier&logoColor=FFFFFF&color=1A2B34)
+![](https://img.shields.io/badge/Knip-informational?style=flat-square&logo=knip&logoColor=FFFFFF&color=f56e0f)
 ![](https://img.shields.io/badge/📝-JSDoc-informational?style=flat-square&logo=jsdoc&logoColor=FFFFFF&color=006FBB&labelColor=006FBB)
 ![](https://img.shields.io/badge/npm-informational?style=flat-square&logo=npm&logoColor=FFFFFF&color=CB0000)
 ![](https://img.shields.io/badge/Git-informational?style=flat-square&logo=git&logoColor=FFFFFF&color=BC4420)
@@ -41,6 +42,8 @@ This is a repository of my personal website that contains links of my projects a
 - `npm run lint:styles:fix` — run style lint fix
 - `npm run format` — run prettier check
 - `npm run format:fix` — run prettier fix all
+- `npm run knip` — run knip check
+- `npm run knip:fix` — run knip fix all
 - `npm run test` — run all tests
 - `npm run test:unit` — run unit tests
 - `npm run test:unit:coverage` — run unit tests coverage check

@@ -1,6 +1,9 @@
 <script setup lang="ts">
-import { LanguageButton, ThemeButton } from './ui';
+import { LanguageButton } from './ui/LanguageButton';
+import { ThemeButton } from './ui/ThemeButton';
 </script>
+
+<script setup lang="ts"></script>
 
 <template>
   <header :class="$style.header" data-id="header-block">

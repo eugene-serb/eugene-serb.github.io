@@ -1,10 +1,18 @@
 <script setup lang="ts">
 import { RouterView } from 'vue-router';
+
+import { useLayouts } from '@/shared/composables';
+
+import { layouts } from './layouts/configs/layouts';
+
+const { layout } = useLayouts(layouts);
 </script>
 
 <template>
   <div :class="$style.root">
-    <RouterView />
+    <Component :is="layout">
+      <RouterView />
+    </Component>
   </div>
 </template>
 

@@ -5,7 +5,7 @@ import { useI18n } from 'vue-i18n';
 
 import LanguageIcon from '@/shared/assets/icons/language.svg';
 import { Locale, useLocaleStore } from '@/shared/stores';
-import { IconButton } from '@/shared/ui';
+import { IconButton } from '@/shared/ui/IconButton';
 
 const { locale } = useI18n();
 const localeStore = useLocaleStore();

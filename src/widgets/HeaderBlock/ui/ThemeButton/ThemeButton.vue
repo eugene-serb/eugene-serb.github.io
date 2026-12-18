@@ -7,7 +7,7 @@ import DarkModeAutoIcon from '@/shared/assets/icons/dark-mode-auto.svg';
 import LightModeIcon from '@/shared/assets/icons/light-mode.svg';
 import LightModeAutoIcon from '@/shared/assets/icons/light-mode-auto.svg';
 import { Theme, useThemeStore } from '@/shared/stores';
-import { IconButton } from '@/shared/ui';
+import { IconButton } from '@/shared/ui/IconButton';
 
 const themeStore = useThemeStore();
 const { preferredTheme, currentTheme } = storeToRefs(themeStore);
