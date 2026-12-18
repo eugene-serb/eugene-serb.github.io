@@ -5,7 +5,7 @@ import NpmIcon from '@/shared/assets/icons/npm.svg';
 import TelegramIcon from '@/shared/assets/icons/telegram.svg';
 import WaveloversIcon from '@/shared/assets/icons/wavelovers.svg';
 
-import { LinkButton } from './ui';
+import { LinkButton } from './ui/LinkButton';
 </script>
 
 <template>

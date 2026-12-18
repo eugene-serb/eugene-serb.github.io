@@ -1,7 +1,8 @@
 <script setup lang="ts">
 import { RouterView } from 'vue-router';
 
-import { FooterBlock, HeaderBlock } from '@/widgets';
+import { FooterBlock } from '@/widgets/FooterBlock';
+import { HeaderBlock } from '@/widgets/HeaderBlock';
 </script>
 
 <template>
