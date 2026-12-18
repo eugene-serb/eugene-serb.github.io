@@ -1,5 +1,1 @@
-npm run knip
-npm run lint
-npm run format
-npm run lint:styles
-npm run type-check
+npx lint-staged
