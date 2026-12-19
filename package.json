@@ -1,6 +1,6 @@
 {
   "name": "eugene-serb.github.io",
-  "version": "2.6.0",
+  "version": "2.6.1",
   "private": true,
   "type": "module",
   "description": "Eugene Serb — Homepage",
@@ -76,7 +76,7 @@
     "husky": "^9.1.7",
     "jiti": "^2.7.0",
     "jsdom": "^31.3.0",
-    "knip": "^6.56.2",
+    "knip": "^6.57.0",
     "lint-staged": "^17.7.0",
     "postcss-html": "^2.0.1",
     "prettier": "^3.10.3",
