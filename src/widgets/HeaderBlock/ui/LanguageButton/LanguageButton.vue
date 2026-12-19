@@ -22,8 +22,8 @@ watch(preferredLocale, (value) => {
 </script>
 
 <template>
-  <IconButton @click="changeLanguage">
-    <LanguageIcon :class="$style.icon" />
+  <IconButton aria-label="Switch language" @click="changeLanguage">
+    <LanguageIcon aria-hidden="true" :class="$style.icon" />
   </IconButton>
 </template>
 

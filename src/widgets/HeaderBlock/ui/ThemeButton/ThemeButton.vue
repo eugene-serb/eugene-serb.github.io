@@ -34,8 +34,8 @@ onMounted(() => {
 </script>
 
 <template>
-  <IconButton @click="themeStore.changeTheme">
-    <component :is="themeIcon" :class="$style.icon" />
+  <IconButton aria-label="Switch theme" @click="themeStore.changeTheme">
+    <component :is="themeIcon" aria-hidden="true" :class="$style.icon" />
   </IconButton>
 </template>
 
