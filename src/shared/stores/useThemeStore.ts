@@ -1,5 +1,5 @@
 import { defineStore } from 'pinia';
-import { onMounted, onUnmounted, ref, watch } from 'vue';
+import { onMounted, onScopeDispose, ref, watch } from 'vue';
 
 export const enum Theme {
   SYSTEM = 'system',
@@ -52,7 +52,7 @@ export const useThemeStore = defineStore('useThemeStore', () => {
     }
   }
 
-  watch(currentTheme, setThemeToLocalStorage);
+  const unwatch = watch(currentTheme, setThemeToLocalStorage);
 
   function setNextTheme() {
     currentTheme.value = NEXT_THEME_BY_PREVIOUS[currentTheme.value];
@@ -95,8 +95,9 @@ export const useThemeStore = defineStore('useThemeStore', () => {
     darkModeMedia.addEventListener('change', handleThemeChange);
   });
 
-  onUnmounted(() => {
+  onScopeDispose(() => {
     darkModeMedia.removeEventListener('change', handleThemeChange);
+    unwatch();
   });
 
   return {

@@ -1,5 +1,5 @@
 import { defineStore } from 'pinia';
-import { onMounted, ref, watch } from 'vue';
+import { onMounted, onScopeDispose, ref, watch } from 'vue';
 
 export const enum Locale {
   EN = 'en',
@@ -25,7 +25,7 @@ export const useLocaleStore = defineStore('useLocale', () => {
     }
   }
 
-  watch(preferredLocale, setLocaleToLocalStorage);
+  const unwatch = watch(preferredLocale, setLocaleToLocalStorage);
 
   function getLocaleFromLocaleStorage() {
     try {
@@ -50,6 +50,10 @@ export const useLocaleStore = defineStore('useLocale', () => {
   onMounted(() => {
     preferredLocale.value = getLocaleFromLocaleStorage();
     setLocaleToLocalStorage(preferredLocale.value);
+  });
+
+  onScopeDispose(() => {
+    unwatch();
   });
 
   return {
