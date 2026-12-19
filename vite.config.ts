@@ -116,6 +116,7 @@ export default defineConfig(({ mode }) => {
       rolldownOptions: {
         input: {
           index: resolve(ROOT, 'index.html'),
+          404: resolve(ROOT, '404.html'),
         },
         output: {
           format: 'es',

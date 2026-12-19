@@ -3,6 +3,10 @@
     "HomePage": {
       "H1": "Eugene Serb — Homepage",
       "meta": {}
+    },
+    "NotFound": {
+      "H1": "Eugene Serb — 404 Page not found",
+      "meta": {}
     }
   },
   "widgets": {
@@ -14,6 +18,10 @@
       "name": "Eugene Serb",
       "license": "Content licensed under ",
       "analytics": "This site does not track you or\u00A0collect any data."
+    },
+    "NotFoundBanner": {
+      "text": "Page not found. Please, go\u00A0to\u00A0the\u00A0",
+      "link": "homepage"
     }
   }
 }

@@ -11,8 +11,10 @@ import { ROUTES } from '@/shared/configs';
     <div :class="$style.banner">
       <h2 :class="$style.banner__title">404</h2>
       <p>
-        <span>File not found. Please, go to the </span>
-        <RouterLink :to="ROUTES.homepage.path" target="_self">homepage</RouterLink>
+        <span>{{ $t('widgets.NotFoundBanner.text') }}</span>
+        <RouterLink :to="ROUTES.homepage.path" target="_self">{{
+          $t('widgets.NotFoundBanner.link')
+        }}</RouterLink>
       </p>
     </div>
   </div>
