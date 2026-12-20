@@ -1,11 +1,12 @@
 <script setup lang="ts">
 defineProps<{
-  link: string;
+  link: HTMLAnchorElement['href'];
+  target: HTMLAnchorElement['target'];
 }>();
 </script>
 
 <template>
-  <a :href="link" target="_blank" rel="noopener noreferrer" :class="$style.button">
+  <a :href="link" :target="target" rel="noopener noreferrer" :class="$style.button">
     <div :class="$style.button__wrapper">
       <div :class="$style.button__iconWrapper">
         <slot name="icon" />

@@ -7,8 +7,8 @@ import AvatarImgSrc from '@/shared/assets/images/avatar.jpg';
     <img :src="AvatarImgSrc" alt="" :class="$style.avatar" />
 
     <div :class="$style.bio">
-      <h2 :class="$style.bio__name">{{ $t('widgets.HeroBlock.name') }}</h2>
-      <h3 :class="$style.bio__description">{{ $t('widgets.HeroBlock.description') }}</h3>
+      <h2 :class="$style.bio__name">{{ $t('pages.HomePage.HeroBlock.name') }}</h2>
+      <h3 :class="$style.bio__description">{{ $t('pages.HomePage.HeroBlock.description') }}</h3>
     </div>
   </section>
 </template>
