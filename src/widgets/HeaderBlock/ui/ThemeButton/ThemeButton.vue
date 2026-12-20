@@ -34,7 +34,10 @@ onMounted(() => {
 </script>
 
 <template>
-  <IconButton aria-label="Switch theme" @click="themeStore.changeTheme">
+  <IconButton
+    :aria-label="$t('widgets.HeaderBlock.ThemeButton.ariaLabel')"
+    @click="themeStore.changeTheme"
+  >
     <component :is="themeIcon" aria-hidden="true" :class="$style.icon" />
   </IconButton>
 </template>

@@ -10,31 +10,31 @@ import { LinkButton } from './ui/LinkButton';
 
 <template>
   <section :class="$style.buttons" data-id="link-buttons">
-    <LinkButton link="https://t.me/eugene_serb">
+    <LinkButton link="https://t.me/eugene_serb" target="_blank">
       <template #icon>
         <TelegramIcon :class="$style.telegramIcon" />
       </template>
       <template #default>Telegram</template>
     </LinkButton>
-    <LinkButton link="https://github.com/eugene-serb">
+    <LinkButton link="https://github.com/eugene-serb" target="_blank">
       <template #icon>
         <GithubIcon :class="$style.githubIcon" />
       </template>
       <template #default>GitHub</template>
     </LinkButton>
-    <LinkButton link="https://www.npmjs.com/~eugene-serb">
+    <LinkButton link="https://www.npmjs.com/~eugene-serb" target="_blank">
       <template #icon>
         <NpmIcon :class="$style.npmIcon" />
       </template>
       <template #default>npm</template>
     </LinkButton>
-    <LinkButton link="https://www.linkedin.com/in/eugene-serb/">
+    <LinkButton link="https://www.linkedin.com/in/eugene-serb/" target="_blank">
       <template #icon>
         <LinkedInIcon :class="$style.linkedinIcon" />
       </template>
       <template #default>LinkedIn</template>
     </LinkButton>
-    <LinkButton link="https://wavelovers.ru/">
+    <LinkButton link="https://wavelovers.ru/" target="_blank">
       <template #icon>
         <WaveloversIcon :class="$style.waveloversIcon" />
       </template>
