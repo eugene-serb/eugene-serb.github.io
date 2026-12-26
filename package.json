@@ -1,6 +1,6 @@
 {
   "name": "eugene-serb.github.io",
-  "version": "2.6.5",
+  "version": "2.6.6",
   "private": true,
   "type": "module",
   "description": "Eugene Serb — Homepage",
@@ -25,7 +25,7 @@
     "url": "https://github.com/eugene-serb/eugene-serb.github.io/issues"
   },
   "engines": {
-    "node": ">=26.15.0",
+    "node": ">=26.15.1",
     "npm": ">=11.21.3"
   },
   "scripts": {
@@ -52,8 +52,8 @@
     "@unhead/vue": "^3.5.5",
     "pinia": "^4.1.1",
     "vue": "^3.5.48",
-    "vue-i18n": "^11.5.2",
-    "vue-router": "^5.7.6"
+    "vue-i18n": "^11.6.0",
+    "vue-router": "^5.7.7"
   },
   "devDependencies": {
     "@commitlint/cli": "^21.3.0",
@@ -64,7 +64,7 @@
     "@types/node": "^26.6.12",
     "@vitejs/plugin-vue": "^6.1.2",
     "@vitest/coverage-v8": "^5.0.5",
-    "@vitest/eslint-plugin": "^1.6.28",
+    "@vitest/eslint-plugin": "^1.6.29",
     "@vue/eslint-config-typescript": "^14.9.0",
     "@vue/test-utils": "^2.6.0",
     "@vue/tsconfig": "^0.9.1",
@@ -72,26 +72,26 @@
     "eslint-config-prettier": "^10.2.0",
     "eslint-plugin-playwright": "^2.12.3",
     "eslint-plugin-simple-import-sort": "^14.0.0",
-    "eslint-plugin-vue": "^10.13.0",
+    "eslint-plugin-vue": "^10.14.0",
     "husky": "^9.1.7",
     "jiti": "^2.7.0",
     "jsdom": "^31.3.0",
-    "knip": "^6.57.0",
-    "lint-staged": "^17.7.0",
+    "knip": "^6.58.0",
+    "lint-staged": "^17.7.1",
     "postcss-html": "^2.0.1",
     "prettier": "^3.10.3",
     "sass": "^1.109.0",
-    "stylelint": "^18.2.0",
+    "stylelint": "^18.3.0",
     "stylelint-config-standard": "^41.1.0",
     "stylelint-config-standard-scss": "^18.0.0",
     "stylelint-config-standard-vue": "^2.0.0",
     "typescript": "^6.0.3",
-    "vite": "^8.4.4",
+    "vite": "^8.4.6",
     "vite-plugin-pwa": "^2.0.0",
     "vite-plugin-vue-devtools": "^8.2.1",
     "vite-svg-loader": "^5.1.3",
     "vitest": "^5.0.5",
     "vue-eslint-parser": "^10.5.1",
-    "vue-tsc": "^3.4.3"
+    "vue-tsc": "^3.4.5"
   }
 }
