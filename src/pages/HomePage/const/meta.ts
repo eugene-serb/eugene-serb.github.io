@@ -1,6 +1,6 @@
 import type { UseHeadInput } from '@unhead/vue';
 
-export const metaHomePage: UseHeadInput = {
+export const metaEn: UseHeadInput = {
   title: 'Eugene Serb — Homepage',
   meta: [
     {
@@ -44,22 +44,46 @@ export const metaHomePage: UseHeadInput = {
   ],
 };
 
-export const personSchema = {
-  '@context': 'https://schema.org',
-  '@type': 'Person',
-  name: [
-    { '@value': 'Eugene Serb', '@language': 'en' },
-    { '@value': 'Евгений Серб', '@language': 'ru' },
+export const metaRu: UseHeadInput = {
+  title: 'Евгений Серб — Домашняя страница',
+  meta: [
+    {
+      name: 'keywords',
+      content:
+        'Евгений Серб, eugene-serb, eugene_serb, eugene.serb, Evgeniy Serb, Евгений Серб, Новороссийск, Новороссийск, контакты, резюме, портфолио, репозитории, услуги, программист, разработчик, инженер-программист, разработка, фронтенд, бэкенд, фуллстек, домашняя страница',
+    },
+    {
+      name: 'description',
+      content:
+        'Привет, друзья! Меня зовут Евгений Серб, и это моя личная страница с контактной информацией, ссылками, услугами, репозиториями и биографией.',
+    },
+    {
+      property: 'og:title',
+      content: 'Евгений Серб — Домашняя страница',
+    },
+    {
+      property: 'og:description',
+      content:
+        'Привет, друзья! Меня зовут Евгений Серб, и это моя личная страница с контактной информацией, ссылками, услугами, репозиториями и биографией.',
+    },
+    {
+      property: 'og:url',
+      content: 'https://eugene-serb.github.io/',
+    },
+    {
+      name: 'twitter:title',
+      content: 'Евгений Серб — Домашняя страница',
+    },
+    {
+      name: 'twitter:description',
+      content:
+        'Привет, друзья! Меня зовут Евгений Серб, и это моя личная страница с контактной информацией, ссылками, услугами, репозиториями и биографией.',
+    },
   ],
-  jobTitle: 'Senior Software Developer',
-  url: 'https://eugene-serb.github.io/',
-  email: 'mailto:eugene.serb@gmail.com',
-  sameAs: [
-    'https://github.com/eugene-serb',
-    'https://www.npmjs.com/~eugene-serb',
-    'https://www.linkedin.com/in/eugene-serb/',
-    'https://t.me/eugene_serb',
-    'https://x.com/EugeneSerb',
-    'https://vk.ru/eugene.serb',
+  link: [
+    {
+      rel: 'canonical',
+      href: 'https://eugene-serb.github.io/',
+    },
   ],
 };

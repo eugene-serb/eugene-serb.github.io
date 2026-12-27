@@ -5,16 +5,14 @@
       "HeroBlock": {
         "name": "Eugene Serb",
         "description": "Senior Software Engineer"
-      },
-      "meta": {}
+      }
     },
     "NotFound": {
       "H1": "Eugene Serb — 404 Page not found",
       "NotFoundBanner": {
         "text": "Page not found. Please, go\u00A0to\u00A0the\u00A0",
         "link": "homepage"
-      },
-      "meta": {}
+      }
     }
   },
   "widgets": {
