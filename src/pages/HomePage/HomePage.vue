@@ -1,20 +1,20 @@
 <script setup lang="ts">
-import { useHead, useHeadSafe } from '@unhead/vue';
+import { type UseHeadInput } from '@unhead/vue';
+import { ref } from 'vue';
 
 import { HeroBlock } from '@/pages/HomePage/ui/HeroBlock';
 import { LinkButtons } from '@/pages/HomePage/ui/LinkButtons';
+import { usePageMeta } from '@/shared/composables';
+import { Locale } from '@/shared/stores';
 
-import { metaHomePage, personSchema } from './const';
+import { metaEn, metaRu } from './const';
 
-useHead(metaHomePage);
-useHeadSafe({
-  script: [
-    {
-      type: 'application/ld+json',
-      textContent: JSON.stringify(personSchema),
-    },
-  ],
+const META_BY_LANGUAGE = ref<Record<Locale, UseHeadInput>>({
+  [Locale.EN]: metaEn,
+  [Locale.RU]: metaRu,
 });
+
+usePageMeta(META_BY_LANGUAGE);
 </script>
 
 <template>
