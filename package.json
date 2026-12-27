@@ -1,6 +1,6 @@
 {
   "name": "eugene-serb.github.io",
-  "version": "2.6.6",
+  "version": "2.6.7",
   "private": true,
   "type": "module",
   "description": "Eugene Serb — Homepage",
@@ -52,14 +52,14 @@
     "@unhead/vue": "^3.5.5",
     "pinia": "^4.1.1",
     "vue": "^3.5.48",
-    "vue-i18n": "^11.6.0",
+    "vue-i18n": "^11.7.0",
     "vue-router": "^5.7.7"
   },
   "devDependencies": {
     "@commitlint/cli": "^21.3.0",
     "@commitlint/config-conventional": "^21.3.0",
     "@playwright/test": "^1.66.1",
-    "@tsconfig/node24": "^24.0.6",
+    "@tsconfig/node26": "^26.0.2",
     "@types/jsdom": "^30.0.0",
     "@types/node": "^26.6.12",
     "@vitejs/plugin-vue": "^6.1.2",
