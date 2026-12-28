@@ -1,8 +1,16 @@
 import type { UseHeadInput } from '@unhead/vue';
 
 export const metaEn: UseHeadInput = {
+  htmlAttrs: {
+    lang: 'en',
+    dir: 'ltr',
+  },
   title: 'Eugene Serb — 404 Page not found',
   meta: [
+    {
+      name: 'robots',
+      content: 'noindex,nofollow',
+    },
     {
       name: 'keywords',
       content: '404 Page not found',
@@ -41,8 +49,16 @@ export const metaEn: UseHeadInput = {
 };
 
 export const metaRu: UseHeadInput = {
+  htmlAttrs: {
+    lang: 'ru',
+    dir: 'ltr',
+  },
   title: 'Евгений Серб — 404 Страница не найдена',
   meta: [
+    {
+      name: 'robots',
+      content: 'noindex,nofollow',
+    },
     {
       name: 'keywords',
       content: '404 Страница не найдена',

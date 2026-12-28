@@ -1,8 +1,16 @@
 import type { UseHeadInput } from '@unhead/vue';
 
 export const metaEn: UseHeadInput = {
+  htmlAttrs: {
+    lang: 'en',
+    dir: 'ltr',
+  },
   title: 'Eugene Serb — Homepage',
   meta: [
+    {
+      name: 'robots',
+      content: 'all',
+    },
     {
       name: 'keywords',
       content:
@@ -45,8 +53,16 @@ export const metaEn: UseHeadInput = {
 };
 
 export const metaRu: UseHeadInput = {
+  htmlAttrs: {
+    lang: 'ru',
+    dir: 'ltr',
+  },
   title: 'Евгений Серб — Домашняя страница',
   meta: [
+    {
+      name: 'robots',
+      content: 'all',
+    },
     {
       name: 'keywords',
       content:
