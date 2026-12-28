@@ -4,6 +4,10 @@ export const metaEn: UseHeadInput = {
   title: 'Eugene Serb — Homepage',
   meta: [
     {
+      name: 'robots',
+      content: 'all',
+    },
+    {
       name: 'keywords',
       content:
         'Eugene Serb, eugene-serb, eugene_serb, eugene.serb, Evgeniy Serb, Евгений Серб, Novorossiysk, Новороссийск, contacts, CV, resume, portfolio, repositories, services, coder, developer, software engineer, development, frontend, backend, fullstack, homepage',
@@ -47,6 +51,10 @@ export const metaEn: UseHeadInput = {
 export const metaRu: UseHeadInput = {
   title: 'Евгений Серб — Домашняя страница',
   meta: [
+    {
+      name: 'robots',
+      content: 'all',
+    },
     {
       name: 'keywords',
       content:

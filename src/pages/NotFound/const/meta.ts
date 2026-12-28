@@ -4,6 +4,10 @@ export const metaEn: UseHeadInput = {
   title: 'Eugene Serb — 404 Page not found',
   meta: [
     {
+      name: 'robots',
+      content: 'noindex,nofollow',
+    },
+    {
       name: 'keywords',
       content: '404 Page not found',
     },
@@ -43,6 +47,10 @@ export const metaEn: UseHeadInput = {
 export const metaRu: UseHeadInput = {
   title: 'Евгений Серб — 404 Страница не найдена',
   meta: [
+    {
+      name: 'robots',
+      content: 'noindex,nofollow',
+    },
     {
       name: 'keywords',
       content: '404 Страница не найдена',
