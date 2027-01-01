@@ -1,6 +1,6 @@
 {
   "name": "eugene-serb.github.io",
-  "version": "2.7.4",
+  "version": "2.7.5",
   "private": true,
   "type": "module",
   "description": "Eugene Serb — Homepage",
@@ -10,7 +10,7 @@
     "personal-website",
     "landing-page"
   ],
-  "license": "GNU GPL v3",
+  "license": "GPL-3.0-only",
   "author": {
     "name": "Eugene Serb",
     "email": "eugene.serb@gmail.com",
@@ -35,8 +35,8 @@
     "type-check": "vue-tsc --build",
     "lint": "eslint . --cache",
     "lint:fix": "eslint . --fix --cache",
-    "lint:styles": "stylelint \"src/**/*.{vue,scss}\"",
-    "lint:styles:fix": "stylelint \"src/**/*.{vue,scss}\" --fix",
+    "lint:styles": "stylelint \"src/**/*.{scss,css,vue}\"",
+    "lint:styles:fix": "stylelint \"src/**/*.{scss,css,vue}\" --fix",
     "format": "prettier --check .",
     "format:fix": "prettier --write .",
     "knip": "knip",

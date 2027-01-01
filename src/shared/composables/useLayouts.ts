@@ -15,7 +15,7 @@ export type Layouts = {
 const HTML_DIV_ELEMENT = 'div' as unknown as HTMLDivElement;
 
 /**
- * Композабл для получения соответствующего лейаута маршруту.
+ * Композабл для получения соответствующего маршруту лейаута.
  */
 export function useLayouts(layouts: Layouts) {
   const route = useRoute();

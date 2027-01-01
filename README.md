@@ -49,3 +49,11 @@ This is a repository of my personal website that contains links of my projects a
 - `npm run test:unit:coverage` — run unit tests coverage check
 - `npm run test:e2e` — run e2e tests
 - `npm run test:e2e:result` — run e2e tests results check
+
+## License
+
+This project is licensed under [GNU GPL v3](./LICENSE.txt).
+
+Content licensed under [CC BY‑NC‑ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/).
+
+Third-party notices and attributions are listed in [THIRD-PARTY-NOTICES](./public/THIRD-PARTY-NOTICES.txt).

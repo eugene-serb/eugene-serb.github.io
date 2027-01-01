@@ -86,7 +86,7 @@ defineProps<{
     text-decoration: none;
   }
 
-  :active {
+  &:active {
     text-decoration: none;
   }
 }
