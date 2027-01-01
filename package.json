@@ -1,6 +1,6 @@
 {
   "name": "eugene-serb.github.io",
-  "version": "2.7.3",
+  "version": "2.7.4",
   "private": true,
   "type": "module",
   "description": "Eugene Serb — Homepage",
@@ -51,7 +51,7 @@
   "dependencies": {
     "@unhead/vue": "^3.5.5",
     "pinia": "^4.1.1",
-    "vue": "^3.5.48",
+    "vue": "^3.5.49",
     "vue-i18n": "^11.7.3",
     "vue-router": "^5.7.7"
   },
