@@ -27,7 +27,7 @@ export const useLocaleStore = defineStore('useLocale', () => {
 
   const unwatch = watch(preferredLocale, setLocaleToLocalStorage);
 
-  function getLocaleFromLocaleStorage() {
+  function getLocaleFromLocalStorage() {
     try {
       const raw = localStorage.getItem(LOCAL_STORAGE_KEY);
 
@@ -48,7 +48,7 @@ export const useLocaleStore = defineStore('useLocale', () => {
   }
 
   onMounted(() => {
-    preferredLocale.value = getLocaleFromLocaleStorage();
+    preferredLocale.value = getLocaleFromLocalStorage();
     setLocaleToLocalStorage(preferredLocale.value);
   });
 

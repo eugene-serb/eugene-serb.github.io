@@ -23,7 +23,7 @@ const currentYear = computed<number>(() => new Date().getFullYear());
       >CC&nbsp;BY&#8209;NC&#8209;ND&nbsp;4.0</a
     >
     <br />
-    <span class="annotation__text">{{ $t('widgets.Footer.analytics') }}</span>
+    <span>{{ $t('widgets.Footer.analytics') }}</span>
   </footer>
 </template>
 
