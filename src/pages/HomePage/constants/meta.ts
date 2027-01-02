@@ -19,7 +19,7 @@ export const metaEn: UseHeadInput = {
     {
       name: 'description',
       content:
-        'Hi, friends! My name is Eugene Serb, and there is my personal page with my contact info, links, services, repositories and biography.',
+        'Hello, friends! My name is Eugene Serb, and here is my personal page with contact information and links.',
     },
     {
       property: 'og:title',
@@ -28,7 +28,7 @@ export const metaEn: UseHeadInput = {
     {
       property: 'og:description',
       content:
-        'Hi, friends! My name is Eugene Serb, and there is my personal page with my contact info, links, services, repositories and biography.',
+        'Hello, friends! My name is Eugene Serb, and here is my personal page with contact information and links.',
     },
     {
       property: 'og:url',
@@ -41,7 +41,7 @@ export const metaEn: UseHeadInput = {
     {
       name: 'twitter:description',
       content:
-        'Hi, friends! My name is Eugene Serb, and there is my personal page with my contact info, links, services, repositories and biography.',
+        'Hello, friends! My name is Eugene Serb, and here is my personal page with contact information and links.',
     },
   ],
   link: [
@@ -71,7 +71,7 @@ export const metaRu: UseHeadInput = {
     {
       name: 'description',
       content:
-        'Привет, друзья! Меня зовут Евгений Серб, и это моя личная страница с контактной информацией, ссылками, услугами, репозиториями и биографией.',
+        'Привет, друзья! Меня зовут Евгений Серб, и это моя личная страница с контактной информацией и ссылками.',
     },
     {
       property: 'og:title',
@@ -80,7 +80,7 @@ export const metaRu: UseHeadInput = {
     {
       property: 'og:description',
       content:
-        'Привет, друзья! Меня зовут Евгений Серб, и это моя личная страница с контактной информацией, ссылками, услугами, репозиториями и биографией.',
+        'Привет, друзья! Меня зовут Евгений Серб, и это моя личная страница с контактной информацией и ссылками.',
     },
     {
       property: 'og:url',
@@ -93,7 +93,7 @@ export const metaRu: UseHeadInput = {
     {
       name: 'twitter:description',
       content:
-        'Привет, друзья! Меня зовут Евгений Серб, и это моя личная страница с контактной информацией, ссылками, услугами, репозиториями и биографией.',
+        'Привет, друзья! Меня зовут Евгений Серб, и это моя личная страница с контактной информацией и ссылками.',
     },
   ],
   link: [
