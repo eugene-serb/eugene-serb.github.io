@@ -54,6 +54,6 @@ This is a repository of my personal website that contains links of my projects a
 
 This project is licensed under [GNU GPL v3](./LICENSE.txt).
 
-Content licensed under [CC BY‑NC‑ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/).
+The content is distributed under the license terms [CC BY‑NC‑ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/).
 
 Third-party notices and attributions are listed in [THIRD-PARTY-NOTICES](./public/THIRD-PARTY-NOTICES.txt).
