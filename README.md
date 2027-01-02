@@ -2,7 +2,7 @@
 
 Personal website. **[[rep](https://github.com/eugene-serb/eugene-serb.github.io/)] [[site](https://eugene-serb.github.io/)]**
 
-This is a repository of my personal website that contains links of my projects and my contacts.
+This is a repository of my personal website, containing links to my projects and contact information.
 
 ## Stack:
 
