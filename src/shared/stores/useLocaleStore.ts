@@ -10,7 +10,7 @@ const ALLOWED_LOCALES: string[] = [Locale.EN, Locale.RU];
 
 const LOCAL_STORAGE_KEY = 'es-locale';
 
-export const useLocaleStore = defineStore('useLocale', () => {
+export const useLocaleStore = defineStore('useLocaleStore', () => {
   const preferredLocale = ref(Locale.EN);
 
   function setLocale(value: Locale) {
