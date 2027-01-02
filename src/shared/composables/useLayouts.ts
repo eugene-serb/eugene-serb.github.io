@@ -1,5 +1,5 @@
-import type { Component } from 'vue';
-import { computed } from 'vue';
+import type { Component, VNode } from 'vue';
+import { computed, h } from 'vue';
 import { useRoute } from 'vue-router';
 
 /**
@@ -9,10 +9,10 @@ export type Layouts = {
   /**
    * Компонент лейаута.
    */
-  [index: string]: Component | HTMLElement;
+  [index: string]: Component | VNode;
 };
 
-const HTML_DIV_ELEMENT = 'div' as unknown as HTMLDivElement;
+const DIV_ELEMENT = h('div');
 
 /**
  * Композабл для получения соответствующего маршруту лейаута.
@@ -24,8 +24,8 @@ export function useLayouts(layouts: Layouts) {
     const routeLayout = route?.meta?.layout;
 
     return routeLayout && typeof routeLayout === 'string'
-      ? (layouts[routeLayout] ?? HTML_DIV_ELEMENT)
-      : HTML_DIV_ELEMENT;
+      ? (layouts[routeLayout] ?? DIV_ELEMENT)
+      : DIV_ELEMENT;
   });
 
   return {
