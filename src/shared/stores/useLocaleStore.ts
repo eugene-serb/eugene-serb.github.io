@@ -6,7 +6,7 @@ export const enum Locale {
   RU = 'ru',
 }
 
-const ALLOWED_LOCALES: string[] = [Locale.EN, Locale.RU];
+const LOCALES: string[] = [Locale.EN, Locale.RU];
 
 const LOCAL_STORAGE_KEY = 'es-locale';
 
@@ -37,7 +37,7 @@ export const useLocaleStore = defineStore('useLocaleStore', () => {
 
       const locale = JSON.parse(raw);
 
-      if (!locale || typeof locale !== 'string' || !ALLOWED_LOCALES.includes(locale)) {
+      if (!locale || typeof locale !== 'string' || !LOCALES.includes(locale)) {
         return Locale.EN;
       }
 
