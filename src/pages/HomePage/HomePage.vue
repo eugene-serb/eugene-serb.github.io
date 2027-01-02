@@ -7,7 +7,7 @@ import { LinkButtons } from '@/pages/HomePage/ui/LinkButtons';
 import { usePageMeta } from '@/shared/composables';
 import { Locale } from '@/shared/stores';
 
-import { metaEn, metaRu } from './const';
+import { metaEn, metaRu } from './constants';
 
 const META_BY_LANGUAGE = ref<Record<Locale, UseHeadInput>>({
   [Locale.EN]: metaEn,

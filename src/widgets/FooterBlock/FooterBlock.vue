@@ -31,5 +31,6 @@ const currentYear = computed<number>(() => new Date().getFullYear());
 .footer {
   width: 100%;
   padding: 0 0 8px;
+  font-size: var(--h6-size);
 }
 </style>

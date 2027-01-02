@@ -9,7 +9,7 @@ export const enum Theme {
 
 type PreferredTheme = Extract<Theme, 'light' | 'dark'>;
 
-const ALL_THEMES: string[] = [Theme.SYSTEM, Theme.DARK, Theme.LIGHT];
+const THEMES: string[] = [Theme.SYSTEM, Theme.DARK, Theme.LIGHT];
 
 const NEXT_THEME_BY_PREVIOUS: Record<Theme, Theme> = {
   [Theme.SYSTEM]: Theme.DARK,
@@ -32,7 +32,7 @@ export const useThemeStore = defineStore('useThemeStore', () => {
 
       const theme = JSON.parse(raw);
 
-      if (!theme || typeof theme !== 'string' || !ALL_THEMES.includes(theme)) {
+      if (!theme || typeof theme !== 'string' || !THEMES.includes(theme)) {
         return Theme.SYSTEM;
       }
 

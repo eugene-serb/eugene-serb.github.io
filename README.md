@@ -2,7 +2,7 @@
 
 Personal website. **[[rep](https://github.com/eugene-serb/eugene-serb.github.io/)] [[site](https://eugene-serb.github.io/)]**
 
-This is a repository of my personal website that contains links of my projects and my contacts.
+This is a repository of my personal website, containing links to my projects and contact information.
 
 ## Stack:
 
@@ -54,6 +54,6 @@ This is a repository of my personal website that contains links of my projects a
 
 This project is licensed under [GNU GPL v3](./LICENSE.txt).
 
-Content licensed under [CC BY‑NC‑ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/).
+The content is distributed under the license terms [CC BY‑NC‑ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/).
 
 Third-party notices and attributions are listed in [THIRD-PARTY-NOTICES](./public/THIRD-PARTY-NOTICES.txt).
